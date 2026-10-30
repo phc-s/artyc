@@ -4,14 +4,14 @@ extends Camera2D
 var min_car_speed: float = 0.0
 var max_car_speed: float = 450.0  
 
-var fixed_zoom: Vector2 = Vector2(1.0, 1.0)
-var min_zoom: Vector2 = Vector2(1.8, 1.8)     # Zoom when stationary
-var max_zoom: Vector2 = Vector2(0.9, 0.9)     # Broader view when fast (smaller vector = wider view)
+var fixed_zoom: Vector2 = Vector2(3.5, 3.5)
+var min_zoom: Vector2 = Vector2(5.0, 5.0)     # Zoom when stationary
+var max_zoom: Vector2 = Vector2(2.0, 2.0)     # Broader view when fast (smaller vector = wider view)
 var zoom_smooth_speed: float = 5.0         
 
 var zoom_step: float = 0.1
-var min_manual_zoom: Vector2 = Vector2(0.2, 0.2)
-var max_manual_zoom: Vector2 = Vector2(5.0, 5.0)
+var min_manual_zoom: Vector2 = Vector2(1.0, 1.0)
+var max_manual_zoom: Vector2 = Vector2(7.5, 7.5)
 
 enum CameraMode { FIXED, SPEED_BASED }
 var current_mode: CameraMode = CameraMode.SPEED_BASED

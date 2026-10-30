@@ -21,10 +21,12 @@ config/icon="uid://ddy8gn1i7r20h"
 
 [display]
 
-window/size/viewport_width=700
-window/size/viewport_height=350
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/resizable=false
+window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-mouse_cursor/custom_image="uid://cei0fxachv6t8"
+window/handheld/orientation=1
 
 [input]
 
